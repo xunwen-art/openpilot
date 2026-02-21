@@ -31,8 +31,7 @@ function install_ubuntu_common_requirements() {
     libcurl4-openssl-dev \
     locales \
     git \
-    git-lfs \
-    xvfb
+    git-lfs
 
   # TODO: vendor the rest of these in third_party/
   $SUDO apt-get install -y --no-install-recommends \
